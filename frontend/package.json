@@ -1,0 +1,38 @@
+{
+  "name": "xingpan-web",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "test": "vitest run src",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@internationalized/date": "^3.9.0",
+    "@lucide/vue": "latest",
+    "@tanstack/vue-table": "^8.21.3",
+    "@vueuse/core": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "echarts": "^6.0.0",
+    "pinia": "^3.0.0",
+    "reka-ui": "^2.4.0",
+    "tailwind-merge": "^3.3.0",
+    "tw-animate-css": "^1.3.0",
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "latest",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^24.0.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "prettier": "^3.10.2",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0",
+    "vitest": "^4.0.0",
+    "vue-tsc": "^3.1.0"
+  }
+}

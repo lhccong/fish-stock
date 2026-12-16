@@ -1,0 +1,461 @@
+.morning {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.morning-tools,
+.morning-tools > div,
+.morning-filters,
+.morning-time,
+.morning-name,
+.morning-page,
+.morning-ladder,
+.morning label,
+.morning-drawer label,
+.morning-rule {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.morning-tools,
+.morning-filters,
+.morning-time,
+.morning-ladder,
+.morning label,
+.morning-drawer label {
+  justify-content: space-between;
+}
+.morning-tools,
+.morning-tools > div,
+.morning-time,
+.morning-filters,
+.morning-page {
+  flex-wrap: wrap;
+}
+.morning-tools strong,
+.morning-tools > div:first-child svg,
+.morning-tools [aria-pressed='true'],
+.morning-ranklist button,
+.morning-empty svg {
+  color: var(--accent);
+}
+.morning-tools span,
+.morning-time,
+.morning-help p,
+.morning-empty p {
+  color: var(--muted-foreground);
+  font-size: 13px;
+}
+.morning-help,
+.morning-empty {
+  padding: 18px;
+  line-height: 1.9;
+}
+.morning-empty {
+  padding: 42px 14px;
+  text-align: center;
+}
+.morning-empty svg {
+  margin: 0 auto 10px;
+}
+.morning-body {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(248px, 23%) minmax(0, 1fr);
+  align-items: start;
+}
+.morning-body.ranks-only {
+  grid-template-columns: minmax(0, 1fr);
+}
+.morning-issue {
+  padding: 6px 12px;
+  background: var(--hover);
+  color: var(--muted-foreground);
+  font-size: 12px;
+  border-radius: 8px;
+}
+.morning-issue::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--board-highlight);
+  margin-right: 8px;
+  vertical-align: 2px;
+}
+.morning-side {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.morning-main,
+.morning-ranklist {
+  padding: 16px;
+}
+.morning-main h2 {
+  font-size: 22px;
+  margin: 16px 0 12px;
+}
+.morning-ranks,
+.morning-stats,
+.morning-quote {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.morning-ranks b,
+.morning-stats strong {
+  display: block;
+  font-size: 18px;
+  margin-top: 4px;
+}
+.morning-ladder {
+  padding: 12px 0;
+  margin: 12px 0;
+  border-block: 1px solid var(--border);
+  font-size: 13px;
+  gap: 4px;
+}
+.morning select,
+.morning input,
+.morning-drawer select,
+.morning-drawer input {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 8px;
+  background: var(--background);
+  color: var(--foreground);
+  font-size: 13px;
+  min-width: 0;
+}
+.morning label,
+.morning-drawer label {
+  font-size: 13px;
+}
+.morning select,
+.morning-drawer select,
+.morning-drawer input {
+  width: 112px;
+  flex-shrink: 0;
+}
+.morning-boards {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.morning-boards button {
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: var(--hover);
+}
+.morning-boards [aria-pressed='true'] {
+  background: var(--primary);
+}
+.morning-ranklist .spread button {
+  display: none;
+}
+.morning-rankinner {
+  margin: 14px 0;
+}
+.morning-rankinner [data-slot='tabs-list'] {
+  display: flex;
+  width: 100%;
+  margin-bottom: 10px;
+}
+.morning-rankinner > div:not([data-slot]) {
+  display: grid;
+  grid-template-columns: 24px auto 1fr;
+  gap: 4px;
+  align-items: center;
+  padding: 7px 0;
+  font-size: 13px;
+}
+.morning-rankinner .overlap {
+  color: var(--accent);
+  font-weight: 600;
+}
+.morning-rankinner b {
+  text-align: right;
+  font-weight: 500;
+}
+.morning-stock {
+  min-width: 0;
+  overflow: hidden;
+}
+.morning-stats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 20px 0;
+}
+.morning-stats > div {
+  padding-left: clamp(12px, 2vw, 28px);
+}
+.morning-stats > div + div {
+  border-left: 1px solid var(--border);
+}
+.morning-stats strong {
+  font-size: 24px;
+  line-height: 1.25;
+}
+.morning-stats i {
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--muted-foreground);
+}
+.morning-stats > div:last-child strong {
+  color: var(--accent);
+}
+.morning-time {
+  background: var(--hover);
+  padding: 10px 18px;
+  gap: 4px 16px;
+}
+.morning-filters {
+  padding: 14px 16px;
+}
+.morning-filters input {
+  width: 145px;
+}
+.morning-stock :is(td, th) {
+  text-align: right;
+  padding: 5px clamp(5px, 0.7vw, 12px);
+  font-size: 13px;
+}
+.morning-stock th {
+  background: var(--hover);
+  font-weight: 500;
+}
+.morning-stock :is(td, th):first-child {
+  text-align: left;
+  padding-left: 12px;
+}
+.morning-stock tbody tr {
+  cursor: pointer;
+}
+.morning-stock tbody tr:hover {
+  background: var(--hover);
+}
+.morning-name {
+  gap: 4px;
+}
+.morning-name button + button {
+  text-align: left;
+  font-weight: 600;
+  color: var(--foreground);
+  font-size: 14px;
+}
+.morning-name button + button:hover {
+  color: var(--accent);
+}
+.morning-name small,
+.morning-rule small {
+  display: block;
+}
+.morning-check {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  justify-items: end;
+  line-height: 1.45;
+  color: var(--accent);
+  min-width: 74px;
+}
+.morning-check[data-status='已通过'] {
+  color: var(--fall);
+}
+.morning-check[data-status='未通过'] {
+  color: var(--muted-foreground);
+}
+.morning-check small {
+  grid-column: 1/-1;
+  font-size: 11px;
+  max-width: 88px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.morning-page {
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  justify-content: flex-end;
+}
+.morning-page small {
+  margin-right: auto;
+}
+.morning-page button {
+  padding: 5px 9px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.morning-page button:enabled:hover {
+  background: var(--hover);
+}
+.morning-drawer .panel {
+  padding: 14px;
+}
+.morning-drawer .morning-review small {
+  display: block;
+  margin: 6px 0 12px;
+}
+.morning-quote {
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+.morning-quote b {
+  display: block;
+  font-size: 15px;
+  color: var(--foreground);
+}
+.morning-drawer label {
+  margin-top: 8px;
+}
+.morning-rule {
+  font-size: 13px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+}
+.morning-rule b {
+  margin-left: auto;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.morning-rule svg {
+  flex-shrink: 0;
+}
+@media (max-width: 1230px) {
+  .morning-stock .m-wide {
+    display: none;
+  }
+}
+@media (max-width: 1050px) {
+  .morning-side {
+    display: contents;
+  }
+  .morning-ranklist {
+    order: 1;
+  }
+  .morning-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .morning-ranklist:not(.expanded) .morning-rankinner {
+    display: none;
+  }
+  .morning-ranklist .spread button {
+    display: inline;
+  }
+  .morning-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 24px;
+    align-items: center;
+  }
+  .morning-main .spread,
+  .morning-boards {
+    grid-column: 1/-1;
+  }
+  .morning-main h2,
+  .morning-ladder {
+    margin: 0;
+  }
+}
+@media (max-width: 740px) {
+  .morning-stock .m-mid {
+    display: none;
+  }
+  .morning,
+  .morning-body,
+  .morning-side {
+    gap: 10px;
+  }
+  .morning-stock th,
+  .morning-stock td {
+    padding: 6px;
+  }
+  .morning-tools > div {
+    gap: 6px;
+  }
+  .morning-tools .ghost-action,
+  .morning-tools [data-slot='button'] {
+    font-size: 12px;
+    padding-inline: 8px;
+    gap: 4px;
+  }
+  .morning-tools .ghost-action svg {
+    display: none;
+  }
+  .morning-main {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 12px;
+    gap: 8px;
+  }
+  .morning-main h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  .morning-ranks {
+    gap: 12px;
+  }
+  .morning-ranks b {
+    margin: 0;
+    font-size: 15px;
+  }
+  .morning-ranks small {
+    font-size: 11px;
+  }
+  .morning-main label {
+    grid-column: 1/-1;
+  }
+  .morning-ladder {
+    grid-column: 1/-1;
+    margin: 0;
+    padding: 6px 0;
+  }
+  .morning-ranklist {
+    padding: 10px 14px;
+  }
+  .morning-stats {
+    gap: 0;
+    padding: 12px 0;
+  }
+  .morning-stats > div {
+    padding-left: 8px;
+  }
+  .morning-stats small {
+    font-size: 11px;
+  }
+  .morning-stats strong {
+    font-size: 18px;
+  }
+  .morning-stats i {
+    font-size: 11px;
+  }
+  .morning-filters,
+  .morning-time {
+    padding: 10px;
+  }
+  .morning-filters [data-slot='tabs'],
+  .morning-filters [data-slot='tabs-list'],
+  .morning-filters input {
+    width: 100%;
+  }
+  .morning-filters button {
+    font-size: 12px;
+    padding-inline: 4px;
+  }
+  .morning-page small {
+    width: 100%;
+  }
+  .morning-stock :is(td, th):first-child {
+    padding-left: 6px;
+  }
+  .morning-check {
+    min-width: 60px;
+  }
+  .morning-time {
+    font-size: 12px;
+  }
+}
